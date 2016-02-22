@@ -7,16 +7,17 @@
 | [Checkboxes] (http://the-internet.herokuapp.com/checkboxes) | |
 | [Disappearing Elements] (http://the-internet.herokuapp.com/disappearing_elements) | |
 | [Drag and Drop] (http://the-internet.herokuapp.com/drag_and_drop) | That when you drag A onto B, that B becomes A? |
-| [Dropdown] (http://the-internet.herokuapp.com/dropdown) | Check that all options can be selected? |
+| [Dropdown] (http://the-internet.herokuapp.com/dropdown) | [Selenium Tip #5] (http://elementalselenium.com/tips/5-select-from-a-dropdown) |
 | [Dynamic Content] (http://the-internet.herokuapp.com/dynamic_content) | |
 | [Dynamic Controls] (http://the-internet.herokuapp.com/dynamic_controls) | |
 | [Dynamic Loading] (http://the-internet.herokuapp.com/dynamic_loading) | |
-| [File Download] (http://the-internet.herokuapp.com/download) | |
+| [File Download] (http://the-internet.herokuapp.com/download) | [Selenium Tip #2] (http://elementalselenium.com/tips/2-download-a-file)
+[Selenium Tip #8] (http://elementalselenium.com/tips/8-download-a-file-revisited) |
 | [File Upload] (http://the-internet.herokuapp.com/upload) | [ Selenium Tip #1] (http://elementalselenium.com/tips/1-upload-a-file) |
 | [Floating Menu] (http://the-internet.herokuapp.com/floating_menu) | | 
 | [Forgot Password] (http://the-internet.herokuapp.com/forgot_password) | |
 | [Form Authentication] (http://the-internet.herokuapp.com/login) | |
-| [Frames] (http://the-internet.herokuapp.com/frames) | | 
+| [Frames] (http://the-internet.herokuapp.com/frames) | [Selenium Tip #3] (http://elementalselenium.com/tips/3-work-with-frames) | 
 | [Geolocation] (http://the-internet.herokuapp.com/geolocation) | |
 | [Hovers] (http://the-internet.herokuapp.com/hovers) | |
 | [Infinite Scroll] (http://the-internet.herokuapp.com/infinite_scroll) | |
@@ -25,7 +26,7 @@
 | [JavaScript onload event error] (http://the-internet.herokuapp.com/javascript_error) | | 
 | [Key Presses] (http://the-internet.herokuapp.com/key_presses) | | 
 | [Large & Deep DOM] (http://the-internet.herokuapp.com/large) | | 
-| [Multiple Windows] (http://the-internet.herokuapp.com/windows) | | 
+| [Multiple Windows] (http://the-internet.herokuapp.com/windows) | [Selenium Tip #4] (http://elementalselenium.com/tips/4-work-with-multiple-windows) | 
 | [Nested Frames] (http://the-internet.herokuapp.com/nested_frames) | |
 | [Notification Messages] (http://the-internet.herokuapp.com/notification_message) | | 
 | [Redirect Link] (http://the-internet.herokuapp.com/redirector) | | 
