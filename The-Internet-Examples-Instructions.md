@@ -16,6 +16,25 @@
 | [Floating Menu] (http://the-internet.herokuapp.com/floating_menu) | | 
 | [Forgot Password] (http://the-internet.herokuapp.com/forgot_password) | |
 | [Form Authentication] (http://the-internet.herokuapp.com/login) | |
-
+| [Frames] (http://the-internet.herokuapp.com/frames) | | 
+| [Geolocation] (http://the-internet.herokuapp.com/geolocation) | |
+| [Hovers] (http://the-internet.herokuapp.com/hovers) | |
+| [Infinite Scroll] (http://the-internet.herokuapp.com/infinite_scroll) | |
+| [JQuery UI Menus] (http://the-internet.herokuapp.com/jqueryui/menu) | |
+| [JavaScript Alerts] (http://the-internet.herokuapp.com/javascript_alerts) | |
+| [JavaScript onload event error] (http://the-internet.herokuapp.com/javascript_error) | | 
+| [Key Presses] (http://the-internet.herokuapp.com/key_presses) | | 
+| [Large & Deep DOM] (http://the-internet.herokuapp.com/large) | | 
+| [Multiple Windows] (http://the-internet.herokuapp.com/windows) | | 
+| [Nested Frames] (http://the-internet.herokuapp.com/nested_frames) | |
+| [Notification Messages (http://the-internet.herokuapp.com/notification_message) | | 
+| [Redirect Link] (http://the-internet.herokuapp.com/redirector) | | 
+| [Secure File Download] (http://the-internet.herokuapp.com/download_secure) | |
+| [Shifting Content] (http://the-internet.herokuapp.com/shifting_content) | |
+| [Slow Resources] (http://the-internet.herokuapp.com/slow) | |
+| [Sortable Data Tables] (http://the-internet.herokuapp.com/tables) | | 
+| [Status Codes] (http://the-internet.herokuapp.com/status_codes) | |
+| [Typos] (http://the-internet.herokuapp.com/typos) | |
+| [WYSIWYG Editor] (http://the-internet.herokuapp.com/tinymce) | | 
 
 
