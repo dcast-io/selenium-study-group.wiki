@@ -2,11 +2,11 @@
 | ------------- | ------------- |
 | [ A/B Testing ] (http://the-internet.herokuapp.com/abtest) | [Selenium Tip #12] (http://elementalselenium.com/tips/12-opt-out-of-ab-tests) |
 | [Basic Auth (user and pass: admin) ] (http://the-internet.herokuapp.com/basic_auth) | [Selenium Tip #13] (http://elementalselenium.com/tips/13-work-with-basic-auth) | 
-| [Broken Images] (http://the-internet.herokuapp.com/broken_images) | That the images load (and alert if they do not)? |
+| [Broken Images] (http://the-internet.herokuapp.com/broken_images) |  |
 | [Challenging DOM] (http://the-internet.herokuapp.com/challenging_dom) | |
 | [Checkboxes] (http://the-internet.herokuapp.com/checkboxes) | |
 | [Disappearing Elements] (http://the-internet.herokuapp.com/disappearing_elements) | |
-| [Drag and Drop] (http://the-internet.herokuapp.com/drag_and_drop) | That when you drag A onto B, that B becomes A? |
+| [Drag and Drop] (http://the-internet.herokuapp.com/drag_and_drop) |  |
 | [Dropdown] (http://the-internet.herokuapp.com/dropdown) | [Selenium Tip #5] (http://elementalselenium.com/tips/5-select-from-a-dropdown) |
 | [Dynamic Content] (http://the-internet.herokuapp.com/dynamic_content) | |
 | [Dynamic Controls] (http://the-internet.herokuapp.com/dynamic_controls) | |
