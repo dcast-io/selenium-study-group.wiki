@@ -11,9 +11,7 @@
 | [Dynamic Content] (http://the-internet.herokuapp.com/dynamic_content) | |
 | [Dynamic Controls] (http://the-internet.herokuapp.com/dynamic_controls) | |
 | [Dynamic Loading] (http://the-internet.herokuapp.com/dynamic_loading) | |
-| [File Download] (http://the-internet.herokuapp.com/download) | [Selenium Tip #2] (http://elementalselenium.com/tips/2-download-a-file)  
-[Selenium Tip #8] (http://elementalselenium.com/tips/8-download-a-file-revisited)
-[Selenium Tip #15] (http://elementalselenium.com/tips/15-download-secure-files) |
+| [File Download] (http://the-internet.herokuapp.com/download) | [Selenium Tip #2] (http://elementalselenium.com/tips/2-download-a-file) [Selenium Tip #8] (http://elementalselenium.com/tips/8-download-a-file-revisited)  [Selenium Tip #15] (http://elementalselenium.com/tips/15-download-secure-files) |
 | [File Upload] (http://the-internet.herokuapp.com/upload) | [ Selenium Tip #1] (http://elementalselenium.com/tips/1-upload-a-file) |
 | [Floating Menu] (http://the-internet.herokuapp.com/floating_menu) | | 
 | [Forgot Password] (http://the-internet.herokuapp.com/forgot_password) | |
