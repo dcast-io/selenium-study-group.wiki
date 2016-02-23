@@ -1,17 +1,17 @@
 | Page | Corresponding Lesson |
 | ------------- | ------------- |
-| [ A/B Testing ] (http://the-internet.herokuapp.com/abtest) | [Selenium Tip #12] (http://elementalselenium.com/tips/12-opt-out-of-ab-tests) |
-| [Basic Auth (user and pass: admin) ] (http://the-internet.herokuapp.com/basic_auth) | [Selenium Tip #13] (http://elementalselenium.com/tips/13-work-with-basic-auth) | 
-| [Broken Images] (http://the-internet.herokuapp.com/broken_images) |  |
+| [ A/B Testing ] (http://the-internet.herokuapp.com/abtest) | [How To Opt Out Of A/B Tests] (http://elementalselenium.com/tips/12-opt-out-of-ab-tests) |
+| [Basic Auth (user and pass: admin) ] (http://the-internet.herokuapp.com/basic_auth) | [How To Access Basic Auth] (http://elementalselenium.com/tips/13-work-with-basic-auth) | 
+| [Broken Images] (http://the-internet.herokuapp.com/broken_images) | [How To Test For Broken Images] (http://elementalselenium.com/tips/67-broken-images)  |
 | [Challenging DOM] (http://the-internet.herokuapp.com/challenging_dom) | |
-| [Checkboxes] (http://the-internet.herokuapp.com/checkboxes) | |
+| [Checkboxes] (http://the-internet.herokuapp.com/checkboxes) | [How To Test Checkboxes] (http://elementalselenium.com/tips/45-checkboxes) |
 | [Disappearing Elements] (http://the-internet.herokuapp.com/disappearing_elements) | |
-| [Drag and Drop] (http://the-internet.herokuapp.com/drag_and_drop) |  |
-| [Dropdown] (http://the-internet.herokuapp.com/dropdown) | [Selenium Tip #5] (http://elementalselenium.com/tips/5-select-from-a-dropdown) |
+| [Drag and Drop] (http://the-internet.herokuapp.com/drag_and_drop) | [How To Test HTML5 Drag and Drop] (http://elementalselenium.com/tips/39-drag-and-drop)  |
+| [Dropdown] (http://the-internet.herokuapp.com/dropdown) | [How To Select from a Dropdown List] (http://elementalselenium.com/tips/5-select-from-a-dropdown) |
 | [Dynamic Content] (http://the-internet.herokuapp.com/dynamic_content) | |
 | [Dynamic Controls] (http://the-internet.herokuapp.com/dynamic_controls) | |
 | [Dynamic Loading] (http://the-internet.herokuapp.com/dynamic_loading) | |
-| [File Download] (http://the-internet.herokuapp.com/download) | [Selenium Tip #2] (http://elementalselenium.com/tips/2-download-a-file) [Selenium Tip #8] (http://elementalselenium.com/tips/8-download-a-file-revisited)  [Selenium Tip #15] (http://elementalselenium.com/tips/15-download-secure-files) |
+| [File Download] (http://the-internet.herokuapp.com/download) | [Selenium Tip #2] (http://elementalselenium.com/tips/2-download-a-file) \| [Selenium Tip #8] (http://elementalselenium.com/tips/8-download-a-file-revisited) \| [Selenium Tip #15] (http://elementalselenium.com/tips/15-download-secure-files) |
 | [File Upload] (http://the-internet.herokuapp.com/upload) | [ Selenium Tip #1] (http://elementalselenium.com/tips/1-upload-a-file) |
 | [Floating Menu] (http://the-internet.herokuapp.com/floating_menu) | | 
 | [Forgot Password] (http://the-internet.herokuapp.com/forgot_password) | |
