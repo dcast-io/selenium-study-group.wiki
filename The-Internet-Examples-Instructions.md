@@ -25,7 +25,7 @@
 | [JavaScript onload event error] (http://the-internet.herokuapp.com/javascript_error) | | 
 | [Key Presses] (http://the-internet.herokuapp.com/key_presses) | | 
 | [Large & Deep DOM] (http://the-internet.herokuapp.com/large) | | 
-| [Multiple Windows] (http://the-internet.herokuapp.com/windows) | [Selenium Tip #4] (http://elementalselenium.com/tips/4-work-with-multiple-windows) | 
+| [Multiple Windows] (http://the-internet.herokuapp.com/windows) | [How To Work with Multiple Windows] (http://elementalselenium.com/tips/4-work-with-multiple-windows) | 
 | [Nested Frames] (http://the-internet.herokuapp.com/nested_frames) | |
 | [Notification Messages] (http://the-internet.herokuapp.com/notification_message) | | 
 | [Redirect Link] (http://the-internet.herokuapp.com/redirector) | | 
